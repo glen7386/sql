@@ -210,4 +210,7 @@ Consider, for example, concepts of fariness, inequality, social structures, marg
 
 ```
 Your thoughts...
+After reading the article “When Databases Get to Define Family,” I gained a new understanding of databases: they are not merely digital archives; rather, they actually reflect the image and status of each individual within society.
+One example cited in this report is that single mothers are often required to provide a false marriage certificate in order to register their children, because the system defaults to the assumption that a family consists of two married parents of opposite sexes. If they cannot provide a marriage certificate, the result is that their children cannot obtain identification documents, and they are barred from accessing many activities and facilities that require such documentation.
+In my daily life, I come into contact with university grading and corporate payroll systems. Student information systems are designed to improve administrative efficiency, but when individual students have different financial and family circumstances, even if the scores displayed by the system are the same, the system cannot reflect the effort behind those scores. Similarly, in modern payroll and wage systems, legitimate labor is typically reflected in “billable hours,” “specific job codes,” or “fixed shift schedules,” but emotional labor or peer-to-peer work guidance is often overlooked. The values embodied by these databases are such that only highly standardized, machine-recognizable labor is recognized.
 ```
