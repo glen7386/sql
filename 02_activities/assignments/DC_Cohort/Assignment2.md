@@ -57,6 +57,25 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 
 ```
 Your answer...
+Type1 Overwrite
+When customer's address changes, new address will overwrite old address
+address_id (PK) 
+ customer_id (FK)
+ street_address
+ city
+ postal_code
+
+Type 2 Retain changes
+When customer's address changes, the new address will inset profile the old address will save as a history address.
+ address_id (PK) 
+ customer_id (FK) 
+ street_address
+ city
+ postal_code
+ start_date
+ end_date
+ is_current
+
 ```
 
 ***
@@ -192,4 +211,8 @@ Consider, for example, concepts of labour, bias, LLM proliferation, moderating c
 
 ```
 Your thoughts...
+In the article “Neural Nets Are Just People All the Way Down,” it is revealed that what is currently referred to as “artificial intelligence” and “autonomous algorithms” are, in fact, a sham; many of the tasks are actually handled by temporary workers hired at low hourly wages. These practices involve deceptive business practices, serious privacy violations, and labor exploitation.
+As mentioned in the article, for these AI models to function properly, massive datasets are required, and this work must be carefully labeled, categorized, and organized by humans. These tasks are often outsourced to workers in the gig economy or to people in developing countries, who frequently face poor working conditions and low wages. The convenience of AI is built on the exploitation of vulnerable groups. One of the most pressing ethical issues is that, in order for algorithms to “safely” filter out violent or hateful content, the mental health of those engaged in content moderation is sacrificed. However, this raises a new problem: human data processing inevitably introduces bias, not to mention the constant pressure these workers face from exhaustion and low pay. These subjective judgments, cultural biases, and human errors are directly incorporated into the training datasets, influencing users of these large language models and thereby perpetuating further bias.
+I remember that Meta, the company behind Facebook, attempted to acquire Manus. This company’s technological strengths lie in autonomous data extraction, code execution, and file processing, enabling a seamless workflow from analysis and execution to structured delivery. This news aligns perfectly with Boykis’s statement that “neural nets are just people.” Given the rapid advancement of artificial intelligence today, traditional methods of hiring temporary workers can no longer keep pace with the times, and competition among tech companies should not come at the expense of the interests of ordinary workers.
+
 ```
